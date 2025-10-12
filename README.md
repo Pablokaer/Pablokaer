@@ -1,6 +1,8 @@
-# Olá, eu sou o Pablo! 👋
+# Hello, It's me, Pablo! 👋
 
-### Desenvolvedor Back-end | Automação de Processos | Java | C# | .NET | Python
+[![An image of @pablokaer's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/pablokaer)](https://holopin.io/@pablokaer)
+
+<!-- ### Desenvolvedor Back-end | Automação de Processos | Java | C# | .NET | Python
 
 Sou desenvolvedor Fullstack com foco em back-end **Java**, **C#**, **.NET** e **Python**, e experiência em automação de processos. Tenho experiência no desenvolvimento de soluções que otimizam e simplificam tarefas repetitivas, utilizando ferramentas como **Selenium** para automação de fluxos web e desktop com **FlaUI**.
 
